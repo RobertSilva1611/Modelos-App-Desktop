@@ -1,0 +1,864 @@
+[
+    {
+        "title": "Relat\u00f3rio de Agregados",
+        "url": "https://app.powerbi.com/groups/0f7487e3-caad-4508-8373-3b7c319e7488/reports/c9078186-6727-4775-a2cb-0cbc81717ca3/1873462dc010ad08406d?experience=power-bi",
+        "keyword": "Painel Agregados",
+        "destination": "Volume di\u00e1rio",
+        "admin": "Alinhamentos BI",
+        "active": true,
+        "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "times": [
+            "08:00",
+            "09:50",
+            "11:50",
+            "13:50",
+            "14:50",
+            "15:50",
+            "16:50",
+            "17:50"
+        ],
+        "last_run": {
+            "12:00": "2025-12-23",
+            "14:50": "2026-03-20",
+            "15:50": "2026-03-20",
+            "16:50": "2026-03-20",
+            "13:50": "2026-03-20",
+            "17:50": "2026-04-09",
+            "08:00": "2026-04-02",
+            "09:50": "2026-03-23",
+            "11:50": "2026-03-20"
+        }
+    },
+    {
+        "title": "Relat\u00f3rio Mobil",
+        "url": "https://app.powerbi.com/groups/0f7487e3-caad-4508-8373-3b7c319e7488/reports/ae3198e3-38e4-4ebf-a69e-05978c1426b1/aed7e284953205c8cd8a?experience=power-bi",
+        "keyword": "An\u00e1lise Mensal",
+        "destination": "Volume di\u00e1rio",
+        "admin": "11964108741",
+        "active": true,
+        "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "times": [
+            "08:00",
+            "09:50",
+            "11:50",
+            "13:50",
+            "14:50",
+            "15:50",
+            "16:50",
+            "17:50"
+        ],
+        "last_run": {
+            "14:50": "2026-03-20",
+            "15:50": "2026-03-20",
+            "16:50": "2026-03-20",
+            "13:50": "2026-03-20",
+            "17:50": "2026-04-09",
+            "08:00": "2026-04-02",
+            "09:50": "2026-03-23",
+            "11:50": "2026-03-20"
+        }
+    },
+    {
+        "title": "AGENDA POSITIVA CONSUMO",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/9efd9957-417a-4b58-bae5-8fda702aed81/aed7e284953205c8cd8a?experience=power-bi",
+        "keyword": "Agenda Positiva - CONSUMO",
+        "destination": "BI x Consumo _ Informa\u00e7\u00f5es",
+        "admin": "11964108741",
+        "active": true,
+        "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "times": [
+            "08:00",
+            "10:20",
+            "14:30",
+            "17:30"
+        ],
+        "last_run": {
+            "14:30": "2026-03-20",
+            "17:30": "2026-03-20",
+            "08:00": "2026-04-02",
+            "10:20": "2026-03-20"
+        }
+    },
+    {
+        "title": "AGENDA POSITIVA MCO",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/9efd9957-417a-4b58-bae5-8fda702aed81/aed7e284953205c8cd8a?experience=power-bi",
+        "keyword": "Agenda Positiva - BRUNO MCO",
+        "destination": "BI x MCO _ Informa\u00e7\u00f5es",
+        "admin": "11964108741",
+        "active": false,
+        "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "times": [
+            "08:00",
+            "10:20",
+            "14:30",
+            "17:30"
+        ],
+        "last_run": {
+            "14:30": "2026-03-20",
+            "17:30": "2026-03-20",
+            "08:00": "2026-03-20",
+            "10:20": "2026-03-20"
+        }
+    },
+    {
+        "title": "AGENDA POSITIVA - PVL SEBASTI\u00c3O",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/9efd9957-417a-4b58-bae5-8fda702aed81/aed7e284953205c8cd8a?experience=power-bi",
+        "keyword": "Agenda Positiva - SEBASTIAO PVL",
+        "destination": "BI x PVL | CVL - Informa\u00e7\u00f5es Coord. Sebasti\u00e3o",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "times": [
+            "08:00",
+            "10:20",
+            "14:30",
+            "17:30"
+        ],
+        "last_run": {
+            "14:30": "2026-03-20",
+            "17:30": "2026-03-20",
+            "08:00": "2026-03-20",
+            "10:20": "2026-03-20"
+        },
+        "active": false
+    },
+    {
+        "title": "AGENDA POSITIVA - PVL VAGO",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/9efd9957-417a-4b58-bae5-8fda702aed81/aed7e284953205c8cd8a?experience=power-bi",
+        "keyword": "Agenda Positiva - VAGO PVL",
+        "destination": "BI x PVL | CVL - Informa\u00e7\u00f5es Coord. Washington",
+        "admin": "Alinhamentos BI",
+        "active": false,
+        "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "times": [
+            "08:00",
+            "10:20",
+            "14:30",
+            "17:30"
+        ],
+        "last_run": {
+            "14:30": "2026-03-20",
+            "17:30": "2026-03-20",
+            "08:00": "2026-03-20",
+            "10:20": "2026-03-20"
+        }
+    },
+    {
+        "title": "PAINEL DE AGREGADOS - MCO",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/cb0fa298-b9ab-4ece-b0da-741d0d24ca78/1873462dc010ad08406d?experience=power-bi",
+        "keyword": "AGREGADOS - MCO",
+        "destination": "BI x MCO _ Informa\u00e7\u00f5es",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "times": [
+            "08:00",
+            "10:20",
+            "14:30",
+            "17:30"
+        ],
+        "last_run": {
+            "14:30": "2026-03-20",
+            "17:30": "2026-03-20",
+            "08:00": "2026-03-20",
+            "10:20": "2026-03-20"
+        },
+        "active": false
+    },
+    {
+        "title": "PAINEL DE AGREGADOS - INTERIOR",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/cb0fa298-b9ab-4ece-b0da-741d0d24ca78/1873462dc010ad08406d?experience=power-bi",
+        "keyword": "AGREGADOS - INTERIOR",
+        "destination": "BI x Interior _ Informa\u00e7\u00f5es",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "times": [
+            "08:00",
+            "10:20",
+            "14:30",
+            "17:30"
+        ],
+        "last_run": {
+            "14:30": "2026-03-20",
+            "17:30": "2026-03-20",
+            "08:00": "2026-03-20",
+            "10:20": "2026-03-20"
+        },
+        "active": false
+    },
+    {
+        "title": "PAINEL DE AGREGADOS - PVL SEBASTIAO",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/cb0fa298-b9ab-4ece-b0da-741d0d24ca78/1873462dc010ad08406d?experience=power-bi",
+        "keyword": "AGREGADOS - SEBASTIAO",
+        "destination": "BI x PVL | CVL - Informa\u00e7\u00f5es Coord. Sebasti\u00e3o",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "times": [
+            "08:00",
+            "10:20",
+            "14:30",
+            "17:30"
+        ],
+        "last_run": {
+            "14:30": "2026-03-20",
+            "17:30": "2026-03-20",
+            "08:00": "2026-03-20",
+            "10:20": "2026-03-20"
+        },
+        "active": false
+    },
+    {
+        "title": "PAINEL DE AGREGADOS - PVL VAGO",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/cb0fa298-b9ab-4ece-b0da-741d0d24ca78/1873462dc010ad08406d?experience=power-bi",
+        "keyword": "AGREGADOS - VAGO",
+        "destination": "BI x PVL | CVL - Informa\u00e7\u00f5es Coord. Washington",
+        "admin": "Alinhamentos BI",
+        "active": false,
+        "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "times": [
+            "08:00",
+            "10:20",
+            "14:30",
+            "17:30"
+        ],
+        "last_run": {
+            "14:30": "2026-03-20",
+            "17:30": "2026-03-20",
+            "08:00": "2026-03-20",
+            "10:20": "2026-03-20"
+        }
+    },
+    {
+        "title": "INDICADORES - CONSUMO FROTAS",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/5ccd5d27-fd64-450a-a203-79a58fdb85ce/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "ACOMP - FROTAS",
+        "destination": "BI x Consumo _ Informa\u00e7\u00f5es",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "times": [
+            "08:00"
+        ],
+        "last_run": {
+            "08:00": "2026-02-27"
+        }
+    },
+    {
+        "title": "INDICADORES - CONSUMO INDUSTRIA",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/5ccd5d27-fd64-450a-a203-79a58fdb85ce/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "ACOMP - INDUSTRIA",
+        "destination": "BI x Consumo _ Informa\u00e7\u00f5es",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "times": [
+            "08:00"
+        ],
+        "last_run": {
+            "08:00": "2026-02-27"
+        }
+    },
+    {
+        "title": "INDICADORES - BRUNO MCO",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/5ccd5d27-fd64-450a-a203-79a58fdb85ce/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "ACOMP - MCO",
+        "destination": "BI x MCO _ Informa\u00e7\u00f5es",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "times": [
+            "08:00"
+        ],
+        "last_run": {
+            "08:00": "2026-02-27"
+        }
+    },
+    {
+        "title": "Indicadores - SEBASTIAO PVL",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/5ccd5d27-fd64-450a-a203-79a58fdb85ce/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "ACOMP - PVL SEBASTIAO",
+        "destination": "BI x PVL | CVL - Informa\u00e7\u00f5es Coord. Sebasti\u00e3o",
+        "admin": "Alinhamentos BI",
+        "active": false,
+        "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "times": [
+            "08:00"
+        ],
+        "last_run": {
+            "08:00": "2026-02-27"
+        }
+    },
+    {
+        "title": "INDICADORES - WASHINGTON PVL",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/5ccd5d27-fd64-450a-a203-79a58fdb85ce/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "ACOMP - PVL WASHINGTON",
+        "destination": "BI x PVL | CVL - Informa\u00e7\u00f5es Coord. Washington",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "times": [
+            "08:00"
+        ],
+        "last_run": {
+            "08:00": "2026-02-27"
+        }
+    },
+    {
+        "title": "INDICADORES INTERIOR",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/5ccd5d27-fd64-450a-a203-79a58fdb85ce/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "ACOMP - INTERIOR",
+        "destination": "BI x Interior _ Informa\u00e7\u00f5es",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "times": [
+            "08:00"
+        ],
+        "last_run": {
+            "08:00": "2026-02-27"
+        }
+    },
+    {
+        "title": "REALIZADO DO DIA - MCO",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/d4ec3916-af00-4929-b912-0567cefaf33a/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "META DIARIA MCO",
+        "destination": "BI x MCO _ Informa\u00e7\u00f5es",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "times": [
+            "16:30",
+            "17:40"
+        ],
+        "last_run": {
+            "17:40": "2026-02-10",
+            "16:30": "2026-02-27"
+        }
+    },
+    {
+        "title": "REALIZADO DO DIA - PVL SEBASTIAO",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/d4ec3916-af00-4929-b912-0567cefaf33a/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "META DIARIA PVL SEBASTIAO",
+        "destination": "BI x PVL | CVL - Informa\u00e7\u00f5es Coord. Sebasti\u00e3o",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "times": [
+            "16:30",
+            "17:40"
+        ],
+        "last_run": {
+            "17:40": "2026-02-10",
+            "16:30": "2026-02-27"
+        }
+    },
+    {
+        "title": "REALIZADO DO DIA - PVL WASHINGTON",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/d4ec3916-af00-4929-b912-0567cefaf33a/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "META DIARIA PVL WASHINGTON",
+        "destination": "BI x PVL | CVL - Informa\u00e7\u00f5es Coord. Washington",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "times": [
+            "16:30",
+            "17:40"
+        ],
+        "last_run": {
+            "17:40": "2026-02-10",
+            "16:30": "2026-02-27"
+        }
+    },
+    {
+        "title": "REALIZADO DO DIA  - INTERIOR",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/d4ec3916-af00-4929-b912-0567cefaf33a/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "META DIARIA INTERIOR",
+        "destination": "BI x Interior _ Informa\u00e7\u00f5es",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "times": [
+            "16:30",
+            "17:40"
+        ],
+        "last_run": {
+            "17:40": "2026-02-10",
+            "16:30": "2026-02-27"
+        }
+    },
+    {
+        "title": "REALIZADO DO DIA - INDUSTRIA",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/d4ec3916-af00-4929-b912-0567cefaf33a/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "META DIARIA INDUSTRIA",
+        "destination": "BI x Consumo _ Informa\u00e7\u00f5es",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "times": [
+            "16:30",
+            "17:40"
+        ],
+        "last_run": {
+            "17:40": "2026-02-10",
+            "16:30": "2026-02-27"
+        }
+    },
+    {
+        "title": "REALIZADO DO DIA - FROTAS",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/d4ec3916-af00-4929-b912-0567cefaf33a/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "META DIARIA FROTAS",
+        "destination": "BI x Consumo _ Informa\u00e7\u00f5es",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "times": [
+            "16:30",
+            "17:40"
+        ],
+        "last_run": {
+            "17:40": "2026-02-10",
+            "16:30": "2026-02-27"
+        }
+    },
+    {
+        "title": "BRUNO MCO -  VISITAS DATA ATUAL",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/59f7e36f-a903-4f33-8e9e-23bf4fb95431/ebda7bf73766369397b3?experience=power-bi",
+        "keyword": "VISITA - BRUNO MCO",
+        "destination": "Roteiro / Visitas - MCO",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "times": [
+            "11:00"
+        ],
+        "last_run": {
+            "11:00": "2026-03-13"
+        }
+    },
+    {
+        "title": "BRUNO CONSUMO FROTAS - VISITA DATA ATUAL",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/59f7e36f-a903-4f33-8e9e-23bf4fb95431/ebda7bf73766369397b3?experience=power-bi",
+        "keyword": "VISITA - BRUNO FROTAS",
+        "destination": "Roteiro / Visitas - Consumo",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "times": [
+            "11:00"
+        ],
+        "last_run": {
+            "11:00": "2026-03-20",
+            "11:06": "2026-01-12"
+        }
+    },
+    {
+        "title": "REINALDO INTERIOR - VISITA DATA ATUAL",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/59f7e36f-a903-4f33-8e9e-23bf4fb95431/ebda7bf73766369397b3?experience=power-bi",
+        "keyword": "VISITA - REINALDO INTERIOR",
+        "destination": "Roteiro / Visitas - Interior",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "times": [
+            "11:00"
+        ],
+        "last_run": {
+            "11:00": "2026-03-20",
+            "11:06": "2026-01-15"
+        }
+    },
+    {
+        "title": "SEBASTIAO - VISITA DATA ATUAL",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/59f7e36f-a903-4f33-8e9e-23bf4fb95431/ebda7bf73766369397b3?experience=power-bi",
+        "keyword": "VISITA - SEBASTIAO PVL",
+        "destination": "Roteiro / Visitas - PVL - Coord. Sebasti\u00e3o",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "times": [
+            "11:00"
+        ],
+        "last_run": {
+            "11:00": "2026-03-13",
+            "11:06": "2026-01-15"
+        }
+    },
+    {
+        "title": "VAGO - VISITA DATA ATUAL",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/59f7e36f-a903-4f33-8e9e-23bf4fb95431/ebda7bf73766369397b3?experience=power-bi",
+        "keyword": "VISITA - VAGO PVL",
+        "destination": "Roteiros | Visitas PVL - Coord. Washington",
+        "admin": "Alinhamentos BI",
+        "active": false,
+        "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "times": [
+            "11:00"
+        ],
+        "last_run": {
+            "11:00": "2026-03-13",
+            "11:06": "2026-01-15"
+        }
+    },
+    {
+        "title": "VISITA DIA ANTERIOR - BRUNO MCO",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/c3955389-8a33-4fb3-9a53-120639cfdbb2/ebda7bf73766369397b3?experience=power-bi",
+        "keyword": "DIA ANTERIOR - BRUNO MCO",
+        "destination": "Roteiro / Visitas - MCO",
+        "admin": "Alinhamentos BI",
+        "active": false,
+        "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "times": [
+            "09:00"
+        ],
+        "last_run": {
+            "09:00": "2026-03-13"
+        }
+    },
+    {
+        "title": "VISITA DIA ANTERIOR - BRUNO FROTAS",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/c3955389-8a33-4fb3-9a53-120639cfdbb2/ebda7bf73766369397b3?experience=power-bi",
+        "keyword": "DIA ANTERIOR  - BRUNO FROTAS",
+        "destination": "Roteiro / Visitas - Consumo",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "times": [
+            "09:00"
+        ],
+        "last_run": {
+            "09:00": "2026-03-20",
+            "09:11": "2026-01-09",
+            "09:21": "2026-01-09"
+        }
+    },
+    {
+        "title": "VISITA DIA ANTERIOR - REINALDO INTERIOR",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/c3955389-8a33-4fb3-9a53-120639cfdbb2/ebda7bf73766369397b3?experience=power-bi",
+        "keyword": "DIA ANTERIOR  - REINALDO",
+        "destination": "Roteiro / Visitas - Interior",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "times": [
+            "09:00"
+        ],
+        "last_run": {
+            "09:00": "2026-03-20",
+            "09:11": "2026-01-09"
+        }
+    },
+    {
+        "title": "VISITA DIA ANTERIOR - SEBASTIAO PVL",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/c3955389-8a33-4fb3-9a53-120639cfdbb2/ebda7bf73766369397b3?experience=power-bi",
+        "keyword": "DIA ANTERIOR  - SEBASTIAO PVL",
+        "destination": "Roteiro / Visitas - PVL - Coord. Sebasti\u00e3o",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "times": [
+            "09:00"
+        ],
+        "last_run": {
+            "09:00": "2026-03-13",
+            "09:11": "2026-01-09",
+            "09:21": "2026-01-09"
+        }
+    },
+    {
+        "title": "VISITA DIA ANTERIOR - VAGO PVL",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/c3955389-8a33-4fb3-9a53-120639cfdbb2/ebda7bf73766369397b3?experience=power-bi",
+        "keyword": "DIA ANTERIOR  - VAGO PVL",
+        "destination": "Roteiros | Visitas PVL - Coord. Washington",
+        "admin": "Alinhamentos BI",
+        "active": false,
+        "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "times": [
+            "09:00"
+        ],
+        "last_run": {
+            "09:00": "2026-03-13",
+            "09:11": "2026-01-09",
+            "09:21": "2026-01-09"
+        }
+    },
+    {
+        "title": "BRUNO CONSUMO INDUSTRIA - VISITA DATA ATUAL",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/59f7e36f-a903-4f33-8e9e-23bf4fb95431/ebda7bf73766369397b3?experience=power-bi",
+        "keyword": "VISITA - BRUNO INDUSTRIA",
+        "destination": "Roteiro / Visitas - Consumo",
+        "admin": "Alinhamentos BI",
+        "active": false,
+        "days": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6
+        ],
+        "times": [
+            "11:00"
+        ],
+        "last_run": {
+            "11:00": "2026-03-20"
+        }
+    },
+    {
+        "title": "VISITA DIA ANTERIOR - BRUNO INDUSTRIA",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/c3955389-8a33-4fb3-9a53-120639cfdbb2/ebda7bf73766369397b3?experience=power-bi",
+        "keyword": "DIA ANTERIOR  - BRUNO INDUSTRIA",
+        "destination": "Roteiro / Visitas - Consumo",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "times": [
+            "09:00"
+        ],
+        "last_run": {
+            "09:00": "2026-03-20"
+        }
+    },
+    {
+        "title": "KPI_SEMANAL_MCO",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/3bafaa4a-9d96-4a4f-a7f7-62eeafe3d081/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "KPI MCO",
+        "destination": "BI x MCO _ Informa\u00e7\u00f5es",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "days": [
+            4
+        ],
+        "times": [
+            "16:50"
+        ],
+        "use_ai": true,
+        "ai_prompt": "Voc\u00ea \u00e9 um analista s\u00eanior de dados e performance comercial, especialista em KPIs de vendas, metas, positiva\u00e7\u00e3o e faturamento.\n\nAnalise o relat\u00f3rio de Acompanhamento KPI \u2013 MCO apresentado (com filtros por per\u00edodo e vendedor), considerando Volume, Pontos, Positiva\u00e7\u00e3o, Faturamento Agregado, 2 Rodas, MILITEC e desempenho semanal de metas.\n\nSua an\u00e1lise deve ser clara, objetiva e orientada \u00e0 tomada de decis\u00e3o, seguindo obrigatoriamente a estrutura abaixo:",
+        "last_run": {
+            "16:50": "2026-02-27"
+        }
+    },
+    {
+        "title": "KPI_SEMANAL_PVL - SEBASTIAO",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/3bafaa4a-9d96-4a4f-a7f7-62eeafe3d081/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "KPI PVL - SEBASTIAO",
+        "destination": "BI x PVL | CVL - Informa\u00e7\u00f5es Coord. Sebasti\u00e3o",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "days": [
+            4
+        ],
+        "times": [
+            "16:50"
+        ],
+        "last_run": {
+            "16:50": "2026-03-20"
+        }
+    },
+    {
+        "title": "KPI_SEMANAL_PVL_VAGO",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/3bafaa4a-9d96-4a4f-a7f7-62eeafe3d081/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "KPI PVL - VAGO",
+        "destination": "BI x PVL | CVL - Informa\u00e7\u00f5es Coord. Washington",
+        "admin": "Alinhamentos BI",
+        "active": false,
+        "days": [
+            4
+        ],
+        "times": [
+            "16:50"
+        ],
+        "last_run": {
+            "16:50": "2026-03-20"
+        }
+    },
+    {
+        "title": "KPI_SEMANAL_INTERIOR",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/3bafaa4a-9d96-4a4f-a7f7-62eeafe3d081/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "KPI INTERIOR",
+        "destination": "BI x Interior _ Informa\u00e7\u00f5es",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "days": [
+            4
+        ],
+        "times": [
+            "16:50"
+        ],
+        "last_run": {
+            "16:50": "2026-02-27"
+        }
+    },
+    {
+        "title": "KPI_SEMANAL_CONSUMO - IND",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/3bafaa4a-9d96-4a4f-a7f7-62eeafe3d081/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "KPI CONSUMO IND",
+        "destination": "BI x Consumo _ Informa\u00e7\u00f5es",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "days": [
+            4
+        ],
+        "times": [
+            "16:50"
+        ],
+        "last_run": {
+            "16:50": "2026-02-27"
+        }
+    },
+    {
+        "title": "KPI_SEMANAL_CONSUMO - FROTAS",
+        "url": "https://app.powerbi.com/groups/9da59b45-9c61-4f5d-8b15-f2fbd38f7412/reports/3bafaa4a-9d96-4a4f-a7f7-62eeafe3d081/7aebe90014bd8c5cadba?experience=power-bi",
+        "keyword": "KPI CONSUMO FROTA",
+        "destination": "BI x Consumo _ Informa\u00e7\u00f5es",
+        "admin": [
+            "Alinhamentos BI"
+        ],
+        "active": false,
+        "days": [
+            4
+        ],
+        "times": [
+            "16:50"
+        ],
+        "last_run": {
+            "16:50": "2026-02-27"
+        }
+    }
+]
